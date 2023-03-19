@@ -21,3 +21,11 @@ create a patchset to send to pi (I currently tag them
 pi/x.x.y/rpi_N). N is a number that incs every time I do this. I can, if
 you like, when I do this create tags with the same N across all current
 branches that I believe are at the same point.
+
+Inevitably test/* branches will fall out of maintenance after some time
+and it seems a bad idea to rename or delete them. I'll keep the list of
+maintained ones here. Currently maintained branches are:
+
+test/4.3.5/main
+test/4.4.1/main
+test/5.1.2/main
